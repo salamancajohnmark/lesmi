@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+<center>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+.accordion {
+  background-color: #eee;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: center;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+  }
+
+.active, .accordion:hover {
+  background-color: lightblue; 
+}
+
+.panel {
+  padding: 0 18px;
+  display: none;
+  background-color: lightblue;
+  overflow: hidden;
+}
+</style>
+</head>
+<body>
+
+<h2>TVL-HE</h2>
+<img src="IMG_20260301_041238.jpg" width="200" height="100">
+<button class="accordion">TVL - Home Economics</button>
+<div class="panel">
+  <p>The TVL-HE (Technical-Vocational-Livelihood Economics) - Home Strand is one of the programs offered under LCBA's Senior High School TVL Track.
+</p>
+<p>The TVL-HE Strand is best suited for students who enjoy cooking, baking, and food preparation, and are interested in careers related to hospitality, tourism, or caregiving. It is ideal for learners who prefer hands-on and practical training, and who want to gain skills for employment or entrepreneurship after Senior High School. This strand is also a great choice for those with a strong interest in service-oriented professions.</p>
+</div>
+
+<button class="accordion">Main Goal of TVL-HE</button>
+<div class="panel">
+  <h3>The TVL-HE Strand aims to:
+</h3>
+<p>•Equip students with livelihood and service skills</p>
+<p>•Provide real-world training for employment or business</p>
+<p>•Prepare learners for TESDA certifications</p>
+<p>•Develop entrepreneurial skills in home-based and hospitality careers</p>
+</div>
+
+<button class="accordion">What Students Learn in TVL-HE</button>
+<div class="panel">
+  <h3>Students under TVL-HE studies a variety of practical subjects such as:</h3>
+  <h3>Cookery and Baking</h3>
+  <p>•Food preparation and cooking techniques</p>
+  <p>•Baking breads, pastries, and desserts</p>
+  <p>•Kitchen safety and sanitation</p>
+  <h3>Housekeeping and Hospitality Services</h3>
+  <p>•Proper cleaning and room maintenance</p>
+  <p>•Hotel and lodging service procedures</p>
+  <p>•Customer service skills</p>
+  <h3>Tourism and Events Management</h3>
+  <p>•Tour guiding basics</p>
+  <p>•Travel and hospitality operations</p>
+  <p>•Event planning and management</p>
+  <h3>Caregiving and Health Services</h3>
+  <p>•Basic caregiving skills</p>
+  <p>•Assisting children, elderly, or patients</p>
+  <p>•Health and wellness support</p>
+  <h3>Beauty and Wellness (in some schools)</h3>
+  <p>•Haircare and skincare services</p>
+  <p>•Personal grooming and wellness training</p>
+  <h3>Entrepreneurship and Livelihood Skills</h3>
+  <p>•Starting small businesses</p>
+  <p>•Product marketing and selling</p>
+  <p>•Managing food or service-related enterprises</p>
+</div>
+<button class="accordion">Advantages of Choosing TVL-HE</button>
+<div class="panel">
+  <h3>Choosing this strand helps students:</h3>
+  <p>•Gain practical skills for everyday life and careers</p>
+  <p>•Become job-ready after Senior High School</p>
+  <p>•Qualify for TESDA National Certificates</p>
+  <p>•Start small businesses like catering or baking</p>
+  <p>•Prepare for hospitality and service-related college courses</p>
+  </div>
+</div>
+<button class="accordion">Possible TESDA Certifications</button>
+<div class="panel">
+  <h3>TVL-HE students may earn certifications such as:</h3>
+  <p>•Cookery NC II</p>
+  <p>•Bread and Pastry Production NC II</p>
+  <p>•Housekeeping NC II</p>
+  <p>•Caregiving NC II</p>
+  <p>•Food and Beverage Services NC II</p>
+  <h3>These certifications increase employability locally and abroad.</h3>
+  </div>
+  <button class="accordion">Career Opportunities After TVL-HE</button>
+<div class="panel">
+  <h3>Graduates may work as:</h3>
+  <p>•Chef or Cook Assistant</p>
+  <p>•Baker or Pastry Maker</p>
+  <p>•Housekeeping Attendant</p>
+  <p>•Hotel or Restaurant Staff</p>
+  <p>•Caregiver</p>
+  <p>•Tour Guide</p>
+  <p>•Event Coordinator</p>
+  <p>•Entrepreneur (catering, food business, salon, etc.)</p>
+  </div>
+  <button class="accordion">College Courses Related to TVL-HE</button>
+<div class="panel">
+  <h3>Students may continue with courses such as:</h3>
+  <p>•Hospitality Management</p>
+  <p>•Tourism Management</p>
+  <p>•Culinary Arts</p>
+  <p>•Nutrition and Dietetics</p>
+  <p>•Entrepreneurship</p>
+  <p>•Hotel and Restaurant Management</p>
+  </div>
+<script>
+var acc = document.getElementsByClassName("accordion");
+var i;
+
+for (i = 0; i < acc.length; i++) {
+  acc[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    var panel = this.nextElementSibling;
+    if (panel.style.display === "block") {
+      panel.style.display = "none";
+    } else {
+      panel.style.display = "block";
+    }
+  });
+}
+</script>
+</center>
+</body>
+</html>
+

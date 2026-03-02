@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="Project.css">
+<title>Responsive Web Design Layout</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  padding: 10px;
+  background: #f1f1f1;
+}
+
+/* Header */
+.header {
+  padding: 2content://com.android.externalstorage.documents/tree/primary%3ALesmar%2FHori::primary:Lesmar/Hori/Project.html0px;
+  text-align: center;
+  background: orange;
+  color: white;
+}
+
+.header h1 {
+  font-size: 50px;
+}
+
+/* Navigation bar */
+.topnav {
+  overflow: hidden;
+  background-color: #333;
+}
+
+/* Navigation links */
+.topnav a {
+  float: left;
+  display: block;
+  color: orange;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Hover effect */
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+/* Columns */
+.leftcolumn {
+  float: left;
+  width: 75%;
+}
+
+.rightcolumn {
+  float: left;
+  width: 25%;
+  background-color: #f1f1f1;
+  padding-left: 20px;
+}
+
+/* Card */
+.card {
+  background-color: black;
+  padding: 20px;
+  margin-top: 20px;
+  text-align: center;
+  color: white;
+}
+
+/* Clear floats */
+.row::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Footer */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: orange;
+  margin-top: 20px;
+  color: white;
+}
+
+/* Responsive layout */
+@media screen and (max-width: 800px) {
+  .leftcolumn, .rightcolumn {
+    width: 100%;
+    padding: 0;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .topnav a {
+    float: none;
+    width: 100%;
+  }
+}
+</style>
+</head>
+
+<div class="header">
+      <p>Project TVL-HE</p>
+</div>
+
+<div class="topnav">
+  <a href="#">About LCBA</a>
+  <a href="#">TVL-HE</a>
+  <a href="#">Image Gallery</a>
+</div>
+
+<div class="card">
+  <p>TVL-HE</p>
+</div>
+
+<div class="row">
+      <div id="game"></div>
+  </div>
+</div>
+
+
+<div class="footer">
+  <h2>Project</h2>
+</div>
+
+</body>
+</html>
